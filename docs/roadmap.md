@@ -9,7 +9,7 @@ Three.js integration is a stated goal and drives the technical foundation order.
 
 ## Priority Order
 
-### 1. Vite Migration (1–2 days) — Technical Foundation
+### ~~1. Vite Migration (1–2 days) — Technical Foundation~~ ✅
 **Why first:** CRA (`react-scripts`) is deprecated. Vite is the prerequisite for reliable Three.js / React Three Fiber integration, significantly faster dev server, and all subsequent work happens in a better environment.  
 **What:** Swap `react-scripts` for Vite, update config files, verify all routes and assets still work.  
 **Blocks:** Everything below.
