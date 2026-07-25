@@ -1,10 +1,7 @@
 import React from 'react'
 import './landing.css'
-import '../../components/featured/featured.css'
 import CTA from '../../components/CTA';
 // import Resume from '../../assets/Resume-Manthan.pdf'
-import FeaturedCard from '../../components/featured/FeaturedCard';
-import { featuredProjects, featuredArtwork, featuredBlog } from '../../assets/data/data.jsx';
 import { NavLink } from "react-router-dom";
 import ME from '../../assets/me.png';
 
